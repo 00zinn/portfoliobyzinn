@@ -241,10 +241,13 @@ export function ContactSection({ t = translations.vi }) {
               </div>
 
               <div className="flex items-center justify-end border-t border-white/[0.08] pt-3.5">
-                <ArrowUpRight
-                  className="h-4 w-4 shrink-0 text-[#888888] transition-colors group-hover:text-white"
-                  aria-hidden="true"
-                />
+                <span className="inline-flex items-center gap-1.5 rounded-lg border border-white/[0.14] bg-[#0a0a0a] px-3 py-1.5 font-mono text-xs font-medium text-[#e5e5e5] transition-colors duration-200 group-hover:border-white/35 group-hover:text-white">
+                  <LangTypeText text={t.contact.visitBtn || 'Truy cập'} />
+                  <ArrowUpRight
+                    className="h-3.5 w-3.5 shrink-0"
+                    aria-hidden="true"
+                  />
+                </span>
               </div>
             </a>
           </ScrollReveal>

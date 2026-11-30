@@ -117,6 +117,7 @@ export const translations = {
       phoneLabel: 'Số điện thoại',
       callBadge: 'Gọi ngay',
       facebookLabel: 'Facebook',
+      visitBtn: 'Truy cập',
       formHeading: 'Gửi tin nhắn',
       formDesc:
         'Điền thông tin bên dưới để gửi lời nhắn trao đổi học tập hoặc chia sẻ ý tưởng.',
@@ -251,6 +252,7 @@ export const translations = {
       phoneLabel: 'Phone Number',
       callBadge: 'Call now',
       facebookLabel: 'Facebook',
+      visitBtn: 'Visit',
       formHeading: 'Send a Message',
       formDesc:
         'Fill out the form below to send a study note, feedback, or project idea.',
