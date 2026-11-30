@@ -17,7 +17,7 @@
  *
  *   {
  *     id: 'ten-du-an-viet-lien',
- *     number: '04',
+ *     number: '05',
  *     title: 'Tên dự án mới bằng Tiếng Việt',
  *     titleEn: 'New Project Title in English',
  *     category: 'Ứng dụng AI, Web',
@@ -25,7 +25,6 @@
  *     description: 'Mô tả chi tiết dự án bằng Tiếng Việt (2 đến 3 câu ngắn gọn, rõ ràng).',
  *     descriptionEn: 'Detailed project description in English (2 to 3 concise sentences).',
  *     techStack: ['Python', 'AI Tools', 'HTML/CSS/JS'],
- *     liveUrl: 'https://ten-du-an.vercel.app',
  *     repoUrl: 'https://github.com/username/ten-repo',
  *     image: '/du-an-moi.png',
  *     status: 'COMPLETED',
@@ -43,7 +42,6 @@
  * - `description`   : Mô tả dự án bằng Tiếng Việt.
  * - `descriptionEn` : Mô tả dự án bằng Tiếng Anh.
  * - `techStack`     : Mảng danh sách công nghệ, ngôn ngữ và công cụ AI sử dụng.
- * - `liveUrl`       : Link xem thử trực tiếp (để `'#'` nếu chưa có link online).
  * - `repoUrl`       : Link mã nguồn GitHub (để `'#'` nếu chưa công khai).
  * - `image`         : Đường dẫn ảnh trong thư mục `public/` hoặc để chuỗi rỗng `''`.
  * - `status`        : Nhãn trạng thái Tiếng Việt (`'COMPLETED'` hoặc `'COMING SOON'`).
@@ -198,7 +196,6 @@ export const projectsData = [
     descriptionEn:
       'Ultra-lightweight Windows file converter written in Go (no Admin rights required), integrated directly into the right-click context menu. Features 1-click background conversion & compression with Windows Toast notifications, Batch Convert (CPU-safe Worker Pool & Dark Tech UI), 100% offline AI transcription/subtitles (.srt/.txt) via whisper.cpp, Lite (~30MB) & Pro (100+ formats including RAW, PSD, SVG) editions, and Custom Presets.',
     techStack: ['Go', 'Windows', 'whisper.cpp', 'Context Menu', 'AI Offline'],
-    liveUrl: 'https://github.com/00zinn/Kameleo/releases',
     repoUrl: 'https://github.com/00zinn/Kameleo/',
     image: KAMELEO_PREVIEW_SVG,
     status: 'COMPLETED',
@@ -217,7 +214,6 @@ export const projectsData = [
     descriptionEn:
       'A clean, intuitive money-saving and expense-tracking web app built to monitor daily spending habits and savings goals.',
     techStack: ['Money Saving', 'Finance', 'Web App'],
-    liveUrl: '#',
     repoUrl: 'https://github.com/00zinn/SnapSpend/',
     image: SNAPSPEND_PREVIEW_SVG,
     status: 'COMPLETED',
@@ -236,9 +232,24 @@ export const projectsData = [
     descriptionEn:
       'End-to-end automated video localization pipeline: Chinese subtitle OCR scanning, subtitle/logo blurring, AI multi-language translation, millisecond-accurate voice dubbing, and direct export to CapCut PC.',
     techStack: ['AI', 'OCR', 'TTS', 'CapCut PC', 'Automation'],
-    liveUrl: '#',
     repoUrl: 'https://github.com/00zinn/AutoVietsub',
     image: AUTOVIETSUB_PREVIEW_SVG,
+    status: 'COMPLETED',
+    statusEn: 'COMPLETED',
+    isComingSoon: false,
+  },
+  {
+    id: 'zinn-portfolio',
+    number: '04',
+    title: 'Zinn Portfolio',
+    titleEn: 'Zinn Portfolio',
+    category: 'Website Cá Nhân, Tương Tác 3D',
+    categoryEn: 'Personal Portfolio, Interactive Web',
+    description: 'Website portfolio cá nhân của To Zinn.',
+    descriptionEn: 'To Zinn’s personal portfolio website.',
+    techStack: ['React', 'Vite', 'Tailwind CSS', 'GSAP', 'WebGL'],
+    repoUrl: 'https://github.com/00zinn/portfoliobyzinn',
+    image: '/project-portfolio.svg',
     status: 'COMPLETED',
     statusEn: 'COMPLETED',
     isComingSoon: false,

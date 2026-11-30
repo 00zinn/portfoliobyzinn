@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState, useCallback } from 'react';
 import { createPortal } from 'react-dom';
 import {
   ArrowLeft,
-  ExternalLink,
   FileCode,
   Folder,
   FolderOpen,
@@ -456,14 +455,12 @@ export function ProjectFolder({
                         : selectedProject.description
                     );
                     const isComingSoon = Boolean(selectedProject.isComingSoon);
-                    const hasLiveUrl =
-                      !isComingSoon &&
-                      selectedProject.liveUrl &&
-                      selectedProject.liveUrl !== '#';
+                    const githubHref =
+                      selectedProject.repoUrl ||
+                      selectedProject.githubUrl ||
+                      '#';
                     const hasRepoUrl =
-                      !isComingSoon &&
-                      selectedProject.repoUrl &&
-                      selectedProject.repoUrl !== '#';
+                      !isComingSoon && githubHref && githubHref !== '#';
 
                     return (
                       <div ref={inspectorRef} className="flex flex-col">
@@ -560,48 +557,10 @@ export function ProjectFolder({
                               </div>
                             )}
 
-                          {/* Action Buttons */}
+                          {/* Action Button: GitHub Only */}
                           <div className="pt-4 border-t border-white/[0.1] flex flex-wrap items-center gap-3">
                             <a
-                              href={hasLiveUrl ? selectedProject.liveUrl : '#'}
-                              target={
-                                hasLiveUrl &&
-                                selectedProject.liveUrl.startsWith('http')
-                                  ? '_blank'
-                                  : undefined
-                              }
-                              rel={
-                                hasLiveUrl &&
-                                selectedProject.liveUrl.startsWith('http')
-                                  ? 'noopener noreferrer'
-                                  : undefined
-                              }
-                              onClick={(e) => {
-                                if (!hasLiveUrl) {
-                                  e.preventDefault();
-                                  return;
-                                }
-                                if (selectedProject.liveUrl.startsWith('#')) {
-                                  closeWindow();
-                                }
-                              }}
-                              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs font-semibold transition-colors ${
-                                hasLiveUrl
-                                  ? 'bg-white text-[#0a0a0a] hover:bg-neutral-200'
-                                  : 'bg-white/[0.05] text-neutral-500 border border-white/[0.1] cursor-not-allowed'
-                              }`}
-                            >
-                              <ExternalLink size={14} />
-                              <LangTypeText
-                                text={
-                                  labels.liveDemoBtn ||
-                                  (isEn ? 'Live Demo' : 'Xem Demo')
-                                }
-                              />
-                            </a>
-
-                            <a
-                              href={hasRepoUrl ? selectedProject.repoUrl : '#'}
+                              href={hasRepoUrl ? githubHref : '#'}
                               target={hasRepoUrl ? '_blank' : undefined}
                               rel={
                                 hasRepoUrl ? 'noopener noreferrer' : undefined
@@ -611,10 +570,10 @@ export function ProjectFolder({
                                   e.preventDefault();
                                 }
                               }}
-                              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs font-medium border transition-colors ${
+                              className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl font-mono text-xs font-semibold transition-colors ${
                                 hasRepoUrl
-                                  ? 'bg-[#18181b] text-white border-white/[0.16] hover:border-white/35'
-                                  : 'bg-[#151517] text-neutral-500 border-white/[0.1] cursor-not-allowed'
+                                  ? 'bg-white text-[#0a0a0a] hover:bg-neutral-200'
+                                  : 'bg-[#151517] text-neutral-500 border border-white/[0.1] cursor-not-allowed'
                               }`}
                             >
                               <Github size={14} />
