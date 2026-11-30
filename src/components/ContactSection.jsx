@@ -4,7 +4,6 @@ import {
   Phone,
   Copy,
   Check,
-  ArrowUp,
   ArrowUpRight,
 } from 'lucide-react';
 import { translations } from '../data/translations';
@@ -91,7 +90,7 @@ export function ContactSection({ t = translations.vi }) {
   return (
     <section
       id="contact"
-      className="relative overflow-x-clip pt-24 pb-12 sm:pt-28 scroll-mt-24"
+      className="relative overflow-x-clip pt-24 pb-20 sm:pt-28 sm:pb-24 scroll-mt-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -252,27 +251,6 @@ export function ContactSection({ t = translations.vi }) {
             </a>
           </ScrollReveal>
         </div>
-
-        {/* Clean Minimalist Footer */}
-        <ScrollReveal
-          as="footer"
-          className="mt-20 border-t border-white/[0.12] pt-8"
-        >
-          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <p className="font-mono text-xs tracking-wide text-[#888888]">
-              {t.footer.copyright}
-            </p>
-
-            <a
-              href="#home"
-              aria-label={t.footer.backToTop}
-              className="inline-flex items-center gap-1.5 rounded-lg border border-white/[0.14] bg-[#141414] px-3 py-1.5 font-mono text-xs text-[#e5e5e5] transition-colors hover:border-white/35 hover:text-white"
-            >
-              <LangTypeText text={t.footer.backToTop} />
-              <ArrowUp className="h-3.5 w-3.5" aria-hidden="true" />
-            </a>
-          </div>
-        </ScrollReveal>
       </div>
     </section>
   );
