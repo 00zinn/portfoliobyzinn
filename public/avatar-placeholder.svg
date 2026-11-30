@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <pattern id="studioGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1" />
+    </pattern>
+    <radialGradient id="keyLight" cx="42%" cy="30%" r="58%">
+      <stop offset="0%" stop-color="#3a3a3a" stop-opacity="0.72" />
+      <stop offset="52%" stop-color="#1b1b1b" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#0a0a0a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="faceLit" x1="220" y1="150" x2="380" y2="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f0f0f0" />
+      <stop offset="58%" stop-color="#c4c4c4" />
+      <stop offset="100%" stop-color="#7d7d7d" />
+    </linearGradient>
+    <linearGradient id="jacketGrad" x1="160" y1="380" x2="450" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#262626" />
+      <stop offset="50%" stop-color="#151515" />
+      <stop offset="100%" stop-color="#0c0c0c" />
+    </linearGradient>
+    <linearGradient id="rimStroke" x1="150" y1="100" x2="450" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88" />
+      <stop offset="55%" stop-color="#a3a3a3" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#404040" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Monochrome Studio Backdrop -->
+  <rect width="600" height="600" fill="#0a0a0a" />
+  <rect width="600" height="600" fill="url(#studioGrid)" />
+  <circle cx="290" cy="245" r="270" fill="url(#keyLight)" />
+
+  <!-- Subtle Studio Halo Ring -->
+  <circle cx="300" cy="252" r="196" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+  <circle cx="300" cy="252" r="218" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="6 8" />
+
+  <!-- Studio Crop Marks -->
+  <path d="M44 68V44H68M532 44H556V68M44 532V556H68M532 556H556V532" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5" />
+
+  <!-- Structured Coder Jacket & Hoodie Shoulders -->
+  <path
+    d="M86 600L110 492C126 426 184 388 258 380H342C416 388 474 426 490 492L514 600H86Z"
+    fill="url(#jacketGrad)"
+    stroke="url(#rimStroke)"
+    stroke-width="2"
+  />
+  <!-- Inner White Crewneck Tee -->
+  <path d="M244 392C264 416 336 416 356 392L340 468L300 492L260 468L244 392Z" fill="#e5e5e5" />
+  <!-- Jacket Lapels & Zipper Seam -->
+  <path d="M232 384L268 486L300 526V600" stroke="#ffffff" stroke-opacity="0.34" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M368 384L332 486L300 526" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.8" stroke-linejoin="round" />
+  <path d="M168 446L212 496V600" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.4" />
+  <path d="M432 446L388 496V600" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.4" />
+
+  <!-- Neck & Studio Cast Shadow -->
+  <path d="M262 326H338V396C338 412 262 412 262 396V326Z" fill="#b8b8b8" />
+  <path d="M262 332C286 356 320 360 338 342V378C312 382 282 372 262 356V332Z" fill="#4a4a4a" />
+
+  <!-- Ears -->
+  <path d="M208 232C196 232 192 250 198 268C202 280 210 284 216 280" fill="#d4d4d4" stroke="#525252" stroke-width="1.5" />
+  <path d="M392 232C404 232 408 250 402 268C398 280 390 284 384 280" fill="#8a8a8a" stroke="#404040" stroke-width="1.5" />
+
+  <!-- Sculpted Head & Jawline -->
+  <path
+    d="M300 132C242 132 210 174 210 234C210 286 236 334 276 350C292 356 308 356 324 350C364 334 390 286 390 234C390 174 358 132 300 132Z"
+    fill="url(#faceLit)"
+    stroke="#ffffff"
+    stroke-opacity="0.5"
+    stroke-width="1.6"
+  />
+  <!-- Subtle Chiaroscuro Shadow Plane on Right Cheek -->
+  <path
+    d="M306 142C354 146 386 182 386 234C386 284 362 330 324 347C314 351 305 353 298 353C322 330 334 288 334 238C334 190 322 158 306 142Z"
+    fill="#1f1f1f"
+    fill-opacity="0.26"
+  />
+
+  <!-- Stylized Youthful Textured Hair (Curtain / Fringe Silhouette) -->
+  <path
+    d="M202 232C194 178 220 120 278 108C304 102 338 106 364 124C394 144 406 184 396 232C390 202 376 182 352 168C346 188 332 204 312 212C318 192 316 176 304 162C290 186 268 204 238 214C244 196 248 182 254 170C230 184 212 206 202 232Z"
+    fill="#121212"
+    stroke="#ffffff"
+    stroke-opacity="0.32"
+    stroke-width="1.6"
+    stroke-linejoin="round"
+  />
+  <!-- Studio Rim Hair Highlights -->
+  <path d="M232 138C254 118 286 112 318 116" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2" stroke-linecap="round" />
+  <path d="M214 174C224 152 242 138 264 132" stroke="#d4d4d4" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Expressive Brows -->
+  <path d="M238 218C250 211 268 211 282 216" stroke="#171717" stroke-width="4.2" stroke-linecap="round" />
+  <path d="M318 216C332 211 350 211 362 218" stroke="#171717" stroke-width="4.2" stroke-linecap="round" />
+
+  <!-- Focused Eyes with Studio Catchlights -->
+  <ellipse cx="261" cy="240" rx="11" ry="7.5" fill="#141414" />
+  <circle cx="258" cy="238" r="2.6" fill="#ffffff" />
+  <ellipse cx="339" cy="240" rx="11" ry="7.5" fill="#141414" />
+  <circle cx="336" cy="238" r="2.6" fill="#ffffff" />
+
+  <!-- Sleek Minimalist Coder Glasses -->
+  <rect x="231" y="223" width="58" height="36" rx="9" fill="#ffffff" fill-opacity="0.06" stroke="#141414" stroke-width="3" />
+  <rect x="311" y="223" width="58" height="36" rx="9" fill="#ffffff" fill-opacity="0.04" stroke="#141414" stroke-width="3" />
+  <path d="M289 238C296 234 304 234 311 238" stroke="#141414" stroke-width="3" stroke-linecap="round" />
+  <path d="M210 236L231 238M369 238L390 236" stroke="#141414" stroke-width="2.6" stroke-linecap="round" />
+  <!-- Crisp White Lens Glare -->
+  <path d="M240 230L252 251" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2.2" stroke-linecap="round" />
+  <path d="M320 230L332 251" stroke="#ffffff" stroke-opacity="0.5" stroke-width="2.2" stroke-linecap="round" />
+
+  <!-- Minimalist Sculpted L-Nose Bridge -->
+  <path d="M300 240V278L291 284" stroke="#262626" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Calm Confident Expression -->
+  <path d="M280 307C293 314 309 314 321 306" stroke="#1f1f1f" stroke-width="3" stroke-linecap="round" />
+  <path d="M293 320H307" stroke="#525252" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round" />
+</svg>
